@@ -33,7 +33,3 @@ Round 3 introduces option contracts and underlying volatility modeling, requirin
 2. **Hedge Execution:** Hedged option exposure by trading the underlying asset `VELVETFRUIT_EXTRACT` in the opposite direction of the net delta to construct a delta-neutral portfolio.
 
 ---
-
-## 📊 Performance Results
-- **Algorithm Performance:** Reached **+1,700 XIRECs** on backtests using Black-Scholes option market making combined with delta-hedging.
-- **Key Learnings:** Relying on static IV parameters and continuously delta-hedging removed potential directional profits. Highlighted the necessity of using time-based schedules and exploiting counterparty behavior in future rounds.

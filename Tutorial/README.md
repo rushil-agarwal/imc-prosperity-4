@@ -35,4 +35,3 @@ The Tutorial Round introduces the foundational structure of the IMC Prosperity p
 
 ## 📊 Performance Results
 - **Official Backtester PnL:** **24,494 XIRECs** over 2 days.
-- **Platform Performance:** Consistently finished near the ~28th percentile of initial runs.

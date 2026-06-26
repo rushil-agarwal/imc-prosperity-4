@@ -36,4 +36,4 @@ Round 1 introduces directionally trending products and requires a shift from pur
 
 ## 📊 Performance Results
 - **Day 0 Backtest:** **58,856 XIRECs** (49,433 on Pepper, 9,423 on Osmium).
-- **Platform Performance:** Stable cap of **9,871 XIRECs** per day due to Pepper's regime change (flat) on Days 1 and 2, which capped further trend-following profits.
+- **Platform Performance:** Stable cap of **9,871 XIRECs** per day due to Pepper's regime change (flat) on Days 1 and 2.

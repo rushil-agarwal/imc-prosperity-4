@@ -34,8 +34,3 @@ We designed a scalable, unified multi-product algorithm to handle market making 
 - **Quoting Execution:** Place passive buy and sell orders at optimized margins:
   - $\text{Our\_Bid} = \text{round}\left(\text{Microprice} - \text{edge} - \text{Skew}\right)$
   - $\text{Our\_Ask} = \text{round}\left(\text{Microprice} + \text{edge} - \text{Skew}\right)$
-
----
-
-## 📊 Performance Results
-- **Performance:** Our OBI-based microprice market maker generated over **22,000 XIRECs** on backtests (`2.py` strategy), demonstrating robustness in multi-product, high-volume regimes.

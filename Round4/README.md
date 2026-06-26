@@ -34,6 +34,3 @@ We performed exploratory data analysis on trade logs to identify specific patter
    - **Exploit Rule:** Fade inventory against `Mark 67` (pure buyer) and `Mark 49` (pure seller).
 
 ---
-
-## 📊 Performance Results
-- **Sniping Strategy:** Directly selling to `Mark 01`'s predictable demand profile provided a zero-inventory option strategy, yielding highly robust and stable algorithmic PnL.

@@ -1,6 +1,6 @@
 # IMC Prosperity 4 — Algorithmic Trading Strategies
 
-This repository contains my algorithmic trading strategies, backtesting workflows, and exploratory data analysis (EDA) for the **IMC Prosperity 4 Challenge**, a premier 15-day global algorithmic trading competition held in April 2026.
+This repository contains my algorithmic trading strategies, backtesting workflows, and exploratory data analysis (EDA) for the **IMC Prosperity 4 Challenge**, a 15-day algorithmic trading competition held in April 2026.
 
 ## 🏆 Performance Overview
 - **Final Global Rank:** 960th out of 20,000+ active participants.
@@ -65,9 +65,3 @@ The repository is organized by round folders, representing the sequential introd
   - Combined OBI momentum signals with inventory-aware microprice adjustments to place passive bids and asks.
 
 ---
-
-## 🛠️ Verification & Building
-All strategies conform to the official platform interface:
-- Standard class `Trader` in a single file `trader.py`.
-- Interface: `run(self, state: TradingState) -> tuple[dict[Symbol, list[Order]], int, str]`.
-- All local codes have been formatted and stripped of comments to make them production-ready.
