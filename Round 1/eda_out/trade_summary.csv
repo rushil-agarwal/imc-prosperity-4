@@ -1,0 +1,3 @@
+product,trade_rows,trade_qty_total,trade_qty_mean,trade_price_min,trade_price_max,trade_price_mean,trade_price_std,trade_price_median,most_common_price
+ASH_COATED_OSMIUM,1265,6593,5.211857707509881,9979.0,10026.0,10000.213438735178,9.398204259758899,10000.0,10010.0
+INTARIAN_PEPPER_ROOT,1011,5230,5.1730959446092974,9995.0,13005.0,11495.941641938674,879.8055475737009,11502.0,10203.0
